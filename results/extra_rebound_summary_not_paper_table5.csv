@@ -1,0 +1,5 @@
+Strategy,Reb_avg_pct,Reb_tstat,NoReb_avg_pct,NoReb_tstat,Diff_pct
+WML All CRSP,-4.092,-4.41,2.076,10.32,-6.168
+WML* All CRSP,1.243,2.68,1.344,8.42,-0.101
+V-WML All CRSP,-1.478,-3.75,1.708,11.66,-3.186
+"Ken French Mom, French website file (reference)",-3.397,-5.13,1.242,11.07,-4.639

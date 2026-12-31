@@ -1,0 +1,537 @@
+table,statistic,paper,paper_sig,v50,v50_sig,s50,v54,v54_sig,s54,v56,v56_sig,s56,c_56_54,c_56_50
+Table 1,A1. Market Rebounds MAR D1,3.42,"",3.39,"",match,3.39,"",match,3.39,"",match,same,same
+Table 1,A1. Market Rebounds MAR D2,2.36,"",2.38,"",match,2.38,"",match,2.38,"",match,same,same
+Table 1,A1. Market Rebounds MAR D3,1.43,"",1.37,"",small gap,1.37,"",small gap,1.37,"",small gap,same,same
+Table 1,A1. Market Rebounds MAR D4,0.82,"",0.85,"",match,0.85,"",match,0.85,"",match,same,same
+Table 1,A1. Market Rebounds MAR D5,0.32,"",0.29,"",match,0.29,"",match,0.29,"",match,same,same
+Table 1,A1. Market Rebounds MAR D6,-0.29,"",-0.34,"",small gap,-0.34,"",small gap,-0.34,"",small gap,same,same
+Table 1,A1. Market Rebounds MAR D7,-0.63,"",-0.56,"",small gap,-0.56,"",small gap,-0.56,"",small gap,same,same
+Table 1,A1. Market Rebounds MAR D8,-0.96,"",-1.01,"",small gap,-1.01,"",small gap,-1.01,"",small gap,same,same
+Table 1,A1. Market Rebounds MAR D9,-0.7,"",-0.72,"",match,-0.72,"",match,-0.72,"",match,same,same
+Table 1,A1. Market Rebounds MAR D10,-0.71,"",-0.7,"",match,-0.7,"",match,-0.7,"",match,same,same
+Table 1,A1. Market Rebounds MAR D10-D1,-4.13,"",-4.09,"",match,-4.09,"",match,-4.09,"",match,same,same
+Table 1,A1. Market Rebounds CAPM D1,1.07,"",1.03,"",match,1.03,"",match,1.03,"",match,same,same
+Table 1,A1. Market Rebounds CAPM D2,1.13,"",1.17,"",match,1.17,"",match,1.17,"",match,same,same
+Table 1,A1. Market Rebounds CAPM D3,1.05,"",1.01,"",match,1.01,"",match,1.01,"",match,same,same
+Table 1,A1. Market Rebounds CAPM D4,0.68,"",0.72,"",match,0.72,"",match,0.72,"",match,same,same
+Table 1,A1. Market Rebounds CAPM D5,0.5,"",0.48,"",match,0.48,"",match,0.48,"",match,same,same
+Table 1,A1. Market Rebounds CAPM D6,-0.03,"",-0.07,"",match,-0.07,"",match,-0.07,"",match,same,same
+Table 1,A1. Market Rebounds CAPM D7,-0.35,"",-0.29,"",small gap,-0.29,"",small gap,-0.29,"",small gap,same,same
+Table 1,A1. Market Rebounds CAPM D8,-0.59,"",-0.65,"",small gap,-0.65,"",small gap,-0.65,"",small gap,same,same
+Table 1,A1. Market Rebounds CAPM D9,-0.74,"",-0.74,"",match,-0.74,"",match,-0.74,"",match,same,same
+Table 1,A1. Market Rebounds CAPM D10,-1.18,"",-1.14,"",match,-1.14,"",match,-1.14,"",match,same,same
+Table 1,A1. Market Rebounds CAPM D10-D1,-2.26,"",-2.17,"",small gap,-2.17,"",small gap,-2.17,"",small gap,same,same
+Table 1,A1. Market Rebounds FF D1,0.92,"",0.93,"",match,0.93,"",match,0.93,"",match,same,same
+Table 1,A1. Market Rebounds FF D2,0.97,"",0.98,"",match,0.98,"",match,0.98,"",match,same,same
+Table 1,A1. Market Rebounds FF D3,0.76,"",0.76,"",match,0.76,"",match,0.76,"",match,same,same
+Table 1,A1. Market Rebounds FF D4,0.56,"",0.57,"",match,0.57,"",match,0.57,"",match,same,same
+Table 1,A1. Market Rebounds FF D5,0.27,"",0.28,"",match,0.28,"",match,0.28,"",match,same,same
+Table 1,A1. Market Rebounds FF D6,-0.1,"",-0.16,"",small gap,-0.16,"",small gap,-0.16,"",small gap,same,same
+Table 1,A1. Market Rebounds FF D7,-0.49,"",-0.42,"",small gap,-0.42,"",small gap,-0.42,"",small gap,same,same
+Table 1,A1. Market Rebounds FF D8,-0.6,"",-0.64,"",match,-0.64,"",match,-0.64,"",match,same,same
+Table 1,A1. Market Rebounds FF D9,-0.71,"",-0.72,"",match,-0.72,"",match,-0.72,"",match,same,same
+Table 1,A1. Market Rebounds FF D10,-1.02,"",-0.97,"",small gap,-0.97,"",small gap,-0.97,"",small gap,same,same
+Table 1,A1. Market Rebounds FF D10-D1,-1.94,"",-1.9,"",match,-1.9,"",match,-1.9,"",match,same,same
+Table 1,A2. Non-Rebounds MAR D1,-1.26,"",-1.24,"",match,-1.24,"",match,-1.24,"",match,same,same
+Table 1,A2. Non-Rebounds MAR D2,-0.81,"",-0.81,"",match,-0.81,"",match,-0.81,"",match,same,same
+Table 1,A2. Non-Rebounds MAR D3,-0.41,"",-0.4,"",match,-0.4,"",match,-0.4,"",match,same,same
+Table 1,A2. Non-Rebounds MAR D4,-0.25,"",-0.23,"",match,-0.23,"",match,-0.23,"",match,same,same
+Table 1,A2. Non-Rebounds MAR D5,-0.12,"",-0.11,"",match,-0.11,"",match,-0.11,"",match,same,same
+Table 1,A2. Non-Rebounds MAR D6,0.03,"",0.04,"",match,0.04,"",match,0.04,"",match,same,same
+Table 1,A2. Non-Rebounds MAR D7,0.21,"",0.24,"",match,0.24,"",match,0.24,"",match,same,same
+Table 1,A2. Non-Rebounds MAR D8,0.35,"",0.38,"",match,0.38,"",match,0.38,"",match,same,same
+Table 1,A2. Non-Rebounds MAR D9,0.44,"",0.45,"",match,0.45,"",match,0.45,"",match,same,same
+Table 1,A2. Non-Rebounds MAR D10,0.82,"",0.84,"",match,0.84,"",match,0.84,"",match,same,same
+Table 1,A2. Non-Rebounds MAR D10-D1,2.07,"",2.08,"",match,2.08,"",match,2.08,"",match,same,same
+Table 1,A2. Non-Rebounds CAPM D1,-1.18,"",-1.17,"",match,-1.17,"",match,-1.17,"",match,same,same
+Table 1,A2. Non-Rebounds CAPM D2,-0.74,"",-0.76,"",match,-0.76,"",match,-0.76,"",match,same,same
+Table 1,A2. Non-Rebounds CAPM D3,-0.39,"",-0.4,"",match,-0.4,"",match,-0.4,"",match,same,same
+Table 1,A2. Non-Rebounds CAPM D4,-0.23,"",-0.23,"",match,-0.23,"",match,-0.23,"",match,same,same
+Table 1,A2. Non-Rebounds CAPM D5,-0.14,"",-0.15,"",match,-0.15,"",match,-0.15,"",match,same,same
+Table 1,A2. Non-Rebounds CAPM D6,0.01,"",0.01,"",match,0.01,"",match,0.01,"",match,same,same
+Table 1,A2. Non-Rebounds CAPM D7,0.18,"",0.19,"",match,0.19,"",match,0.19,"",match,same,same
+Table 1,A2. Non-Rebounds CAPM D8,0.31,"",0.32,"",match,0.32,"",match,0.32,"",match,same,same
+Table 1,A2. Non-Rebounds CAPM D9,0.45,"",0.43,"",match,0.43,"",match,0.43,"",match,same,same
+Table 1,A2. Non-Rebounds CAPM D10,0.83,"",0.83,"",match,0.83,"",match,0.83,"",match,same,same
+Table 1,A2. Non-Rebounds CAPM D10-D1,2,"",1.99,"",match,1.99,"",match,1.99,"",match,same,same
+Table 1,A2. Non-Rebounds FF D1,-1.15,"",-1.14,"",match,-1.14,"",match,-1.14,"",match,same,same
+Table 1,A2. Non-Rebounds FF D2,-0.76,"",-0.79,"",match,-0.79,"",match,-0.79,"",match,same,same
+Table 1,A2. Non-Rebounds FF D3,-0.41,"",-0.41,"",match,-0.41,"",match,-0.41,"",match,same,same
+Table 1,A2. Non-Rebounds FF D4,-0.24,"",-0.24,"",match,-0.24,"",match,-0.24,"",match,same,same
+Table 1,A2. Non-Rebounds FF D5,-0.16,"",-0.17,"",match,-0.17,"",match,-0.17,"",match,same,same
+Table 1,A2. Non-Rebounds FF D6,0,"",0,"",match,0,"",match,0,"",match,same,same
+Table 1,A2. Non-Rebounds FF D7,0.18,"",0.2,"",match,0.2,"",match,0.2,"",match,same,same
+Table 1,A2. Non-Rebounds FF D8,0.31,"",0.31,"",match,0.31,"",match,0.31,"",match,same,same
+Table 1,A2. Non-Rebounds FF D9,0.45,"",0.43,"",match,0.43,"",match,0.43,"",match,same,same
+Table 1,A2. Non-Rebounds FF D10,0.84,"",0.85,"",match,0.85,"",match,0.85,"",match,same,same
+Table 1,A2. Non-Rebounds FF D10-D1,1.99,"",2,"",match,2,"",match,2,"",match,same,same
+Table 1,B1. Market Rebounds MAR D1,4.81,"",4.93,"",small gap,4.76,"",match,4.76,"",match,same,BETTER
+Table 1,B1. Market Rebounds MAR D2,3.41,"",3.44,"",match,3.48,"",small gap,3.48,"",small gap,same,worse
+Table 1,B1. Market Rebounds MAR D3,2.54,"",2.45,"",small gap,2.4,"",small gap,2.4,"",small gap,same,same
+Table 1,B1. Market Rebounds MAR D4,1.63,"",1.66,"",match,1.69,"",small gap,1.69,"",small gap,same,worse
+Table 1,B1. Market Rebounds MAR D5,0.79,"",1,"",small gap,0.61,"",small gap,0.61,"",small gap,same,same
+Table 1,B1. Market Rebounds MAR D6,0.23,"",0.09,"",small gap,0.22,"",match,0.22,"",match,same,BETTER
+Table 1,B1. Market Rebounds MAR D7,-0.44,"",-0.47,"",match,-0.45,"",match,-0.45,"",match,same,same
+Table 1,B1. Market Rebounds MAR D8,-0.72,"",-0.76,"",match,-0.81,"",small gap,-0.81,"",small gap,same,worse
+Table 1,B1. Market Rebounds MAR D9,-1.42,"",-1.57,"",small gap,-1.44,"",match,-1.44,"",match,same,BETTER
+Table 1,B1. Market Rebounds MAR D10,-2.11,"",-2.24,"",small gap,-2.06,"",match,-2.06,"",match,same,BETTER
+Table 1,B1. Market Rebounds MAR D10-D1,-6.91,"",-7.17,"",small gap,-6.82,"",small gap,-6.82,"",small gap,same,same
+Table 1,B1. Market Rebounds CAPM D1,1.45,"",1.39,"",small gap,1.3,"",small gap,1.3,"",small gap,same,same
+Table 1,B1. Market Rebounds CAPM D2,1.04,"",1.01,"",match,1.2,"",small gap,1.2,"",small gap,same,worse
+Table 1,B1. Market Rebounds CAPM D3,1.23,"",1.13,"",small gap,1.14,"",small gap,1.14,"",small gap,same,same
+Table 1,B1. Market Rebounds CAPM D4,0.76,"",0.68,"",small gap,0.79,"",match,0.79,"",match,same,BETTER
+Table 1,B1. Market Rebounds CAPM D5,0.41,"",0.59,"",small gap,0.27,"",small gap,0.27,"",small gap,same,same
+Table 1,B1. Market Rebounds CAPM D6,0.1,"",-0.05,"",small gap,0.11,"",match,0.11,"",match,same,BETTER
+Table 1,B1. Market Rebounds CAPM D7,-0.22,"",-0.2,"",match,-0.26,"",match,-0.26,"",match,same,same
+Table 1,B1. Market Rebounds CAPM D8,-0.25,"",-0.28,"",match,-0.28,"",match,-0.28,"",match,same,same
+Table 1,B1. Market Rebounds CAPM D9,-0.65,"",-0.7,"",match,-0.68,"",match,-0.68,"",match,same,same
+Table 1,B1. Market Rebounds CAPM D10,-0.84,"",-0.95,"",small gap,-0.85,"",match,-0.85,"",match,same,BETTER
+Table 1,B1. Market Rebounds CAPM D10-D1,-2.28,"",-2.53,"",small gap,-2.25,"",match,-2.25,"",match,same,BETTER
+Table 1,B1. Market Rebounds FF D1,1.25,"",1.19,"",small gap,1.11,"",small gap,1.11,"",small gap,same,same
+Table 1,B1. Market Rebounds FF D2,0.93,"",0.9,"",match,1.1,"",small gap,1.1,"",small gap,same,worse
+Table 1,B1. Market Rebounds FF D3,1.05,"",0.97,"",small gap,0.99,"",small gap,0.99,"",small gap,same,same
+Table 1,B1. Market Rebounds FF D4,0.68,"",0.61,"",small gap,0.69,"",match,0.69,"",match,same,BETTER
+Table 1,B1. Market Rebounds FF D5,0.39,"",0.59,"",small gap,0.3,"",small gap,0.3,"",small gap,same,same
+Table 1,B1. Market Rebounds FF D6,0.05,"",-0.15,"",small gap,0,"",match,0,"",match,same,BETTER
+Table 1,B1. Market Rebounds FF D7,-0.18,"",-0.17,"",match,-0.18,"",match,-0.18,"",match,same,same
+Table 1,B1. Market Rebounds FF D8,-0.31,"",-0.3,"",match,-0.3,"",match,-0.3,"",match,same,same
+Table 1,B1. Market Rebounds FF D9,-0.66,"",-0.76,"",small gap,-0.74,"",small gap,-0.74,"",small gap,same,same
+Table 1,B1. Market Rebounds FF D10,-0.78,"",-0.96,"",small gap,-0.79,"",match,-0.79,"",match,same,BETTER
+Table 1,B1. Market Rebounds FF D10-D1,-2.03,"",-2.29,"",small gap,-1.94,"",small gap,-1.94,"",small gap,same,same
+Table 1,B2. Non-Rebounds MAR D1,-1.04,"",-1.03,"",match,-1.03,"",match,-1.03,"",match,same,same
+Table 1,B2. Non-Rebounds MAR D2,-0.66,"",-0.68,"",match,-0.61,"",small gap,-0.61,"",small gap,same,worse
+Table 1,B2. Non-Rebounds MAR D3,-0.27,"",-0.27,"",match,-0.28,"",match,-0.28,"",match,same,same
+Table 1,B2. Non-Rebounds MAR D4,-0.25,"",-0.22,"",match,-0.23,"",match,-0.23,"",match,same,same
+Table 1,B2. Non-Rebounds MAR D5,-0.12,"",-0.06,"",small gap,-0.1,"",match,-0.1,"",match,same,BETTER
+Table 1,B2. Non-Rebounds MAR D6,-0.06,"",0.02,"",small gap,-0.05,"",match,-0.05,"",match,same,BETTER
+Table 1,B2. Non-Rebounds MAR D7,0.01,"",-0.01,"",match,0.02,"",match,0.02,"",match,same,same
+Table 1,B2. Non-Rebounds MAR D8,0.18,"",0.21,"",match,0.23,"",small gap,0.23,"",small gap,same,worse
+Table 1,B2. Non-Rebounds MAR D9,0.34,"",0.31,"",match,0.36,"",match,0.36,"",match,same,same
+Table 1,B2. Non-Rebounds MAR D10,0.18,"",0.21,"",match,0.23,"",small gap,0.23,"",small gap,same,worse
+Table 1,B2. Non-Rebounds MAR D10-D1,1.23,"",1.29,"",small gap,1.3,"",small gap,1.3,"",small gap,same,same
+Table 1,B2. Non-Rebounds CAPM D1,-0.94,"",-0.93,"",match,-0.93,"",match,-0.93,"",match,same,same
+Table 1,B2. Non-Rebounds CAPM D2,-0.54,"",-0.57,"",match,-0.52,"",match,-0.52,"",match,same,same
+Table 1,B2. Non-Rebounds CAPM D3,-0.23,"",-0.27,"",match,-0.27,"",match,-0.27,"",match,same,same
+Table 1,B2. Non-Rebounds CAPM D4,-0.22,"",-0.2,"",match,-0.21,"",match,-0.21,"",match,same,same
+Table 1,B2. Non-Rebounds CAPM D5,-0.12,"",-0.09,"",match,-0.13,"",match,-0.13,"",match,same,same
+Table 1,B2. Non-Rebounds CAPM D6,-0.07,"",0,"",small gap,-0.07,"",match,-0.07,"",match,same,BETTER
+Table 1,B2. Non-Rebounds CAPM D7,-0.01,"",-0.06,"",match,-0.01,"",match,-0.01,"",match,same,same
+Table 1,B2. Non-Rebounds CAPM D8,0.18,"",0.2,"",match,0.21,"",match,0.21,"",match,same,same
+Table 1,B2. Non-Rebounds CAPM D9,0.33,"",0.27,"",small gap,0.33,"",match,0.33,"",match,same,BETTER
+Table 1,B2. Non-Rebounds CAPM D10,0.17,"",0.13,"",match,0.14,"",match,0.14,"",match,same,same
+Table 1,B2. Non-Rebounds CAPM D10-D1,1.11,"",1.1,"",match,1.07,"",match,1.07,"",match,same,same
+Table 1,B2. Non-Rebounds FF D1,-0.91,"",-0.89,"",match,-0.88,"",match,-0.88,"",match,same,same
+Table 1,B2. Non-Rebounds FF D2,-0.53,"",-0.53,"",match,-0.51,"",match,-0.51,"",match,same,same
+Table 1,B2. Non-Rebounds FF D3,-0.27,"",-0.31,"",match,-0.31,"",match,-0.31,"",match,same,same
+Table 1,B2. Non-Rebounds FF D4,-0.29,"",-0.25,"",match,-0.28,"",match,-0.28,"",match,same,same
+Table 1,B2. Non-Rebounds FF D5,-0.15,"",-0.13,"",match,-0.16,"",match,-0.16,"",match,same,same
+Table 1,B2. Non-Rebounds FF D6,-0.06,"",0,"",small gap,-0.07,"",match,-0.07,"",match,same,BETTER
+Table 1,B2. Non-Rebounds FF D7,-0.02,"",-0.09,"",small gap,-0.02,"",match,-0.02,"",match,same,BETTER
+Table 1,B2. Non-Rebounds FF D8,0.17,"",0.19,"",match,0.19,"",match,0.19,"",match,same,same
+Table 1,B2. Non-Rebounds FF D9,0.34,"",0.28,"",small gap,0.34,"",match,0.34,"",match,same,BETTER
+Table 1,B2. Non-Rebounds FF D10,0.13,"",0.15,"",match,0.15,"",match,0.15,"",match,same,same
+Table 1,B2. Non-Rebounds FF D10-D1,1.04,"",1.09,"",small gap,1.09,"",small gap,1.09,"",small gap,same,same
+Table 2,"A3 rebound, Mom 5-1 within NH quintile, quintile 1",-0.04,"",-0.01,"",match,0.05,"",small gap,0.05,"",small gap,same,worse
+Table 2,"A3 rebound, Mom 5-1 within NH quintile, quintile 2",0.9,"",1.02,"",small gap,0.96,"",small gap,0.96,"",small gap,same,same
+Table 2,"A3 rebound, Mom 5-1 within NH quintile, quintile 3",1.38,"",1.28,"",small gap,1.37,"",match,1.37,"",match,same,BETTER
+Table 2,"A3 rebound, Mom 5-1 within NH quintile, quintile 4",1.5,"",1.18,"",small gap,1.3,"",small gap,1.3,"",small gap,same,same
+Table 2,"A3 rebound, Mom 5-1 within NH quintile, quintile 5",0.49,"",0.42,"",small gap,0.65,"",small gap,0.65,"",small gap,same,same
+Table 2,"A4 non-rebound, Mom 5-1 within NH quintile, quintile 1",1.58,"",1.53,"",small gap,1.57,"",match,1.57,"",match,same,BETTER
+Table 2,"A4 non-rebound, Mom 5-1 within NH quintile, quintile 2",0.97,"",0.89,"",small gap,0.95,"",match,0.95,"",match,same,BETTER
+Table 2,"A4 non-rebound, Mom 5-1 within NH quintile, quintile 3",1.04,"",1.12,"",small gap,1.06,"",match,1.06,"",match,same,BETTER
+Table 2,"A4 non-rebound, Mom 5-1 within NH quintile, quintile 4",0.84,"",0.8,"",match,0.81,"",match,0.81,"",match,same,same
+Table 2,"A4 non-rebound, Mom 5-1 within NH quintile, quintile 5",0.87,"",0.84,"",match,0.88,"",match,0.88,"",match,same,same
+Table 2,"B1 rebound, NH 5-1 within Mom quintile, quintile 1",-4.98,"",-4.97,"",match,-4.86,"",small gap,-4.86,"",small gap,same,worse
+Table 2,"B1 rebound, NH 5-1 within Mom quintile, quintile 2",-4.65,"",-4.61,"",match,-4.4,"",small gap,-4.4,"",small gap,same,worse
+Table 2,"B1 rebound, NH 5-1 within Mom quintile, quintile 3",-4.23,"",-4.46,"",small gap,-4.03,"",small gap,-4.03,"",small gap,same,same
+Table 2,"B1 rebound, NH 5-1 within Mom quintile, quintile 4",-3.36,"",-3.67,"",small gap,-3.22,"",small gap,-3.22,"",small gap,same,same
+Table 2,"B1 rebound, NH 5-1 within Mom quintile, quintile 5",-3.83,"",-3.44,"",small gap,-3.82,"",match,-3.82,"",match,same,BETTER
+Table 2,"B2 non-rebound, NH 5-1 within Mom quintile, quintile 1",0.52,"",0.62,"",small gap,0.51,"",match,0.51,"",match,same,BETTER
+Table 2,"B2 non-rebound, NH 5-1 within Mom quintile, quintile 2",-0.09,"",0.11,"",small gap,-0.02,"",small gap,-0.02,"",small gap,same,same
+Table 2,"B2 non-rebound, NH 5-1 within Mom quintile, quintile 3",0,"",0.04,"",match,-0.03,"",match,-0.03,"",match,same,same
+Table 2,"B2 non-rebound, NH 5-1 within Mom quintile, quintile 4",0.1,"",0.15,"",match,0.15,"",match,0.15,"",match,same,same
+Table 2,"B2 non-rebound, NH 5-1 within Mom quintile, quintile 5",0.3,"",0.3,"",match,0.33,"",match,0.33,"",match,same,same
+Table 3,A. Market Rebounds Nearhigh D1,65.75,"",67.41,"",large gap,65.7,"",match,65.7,"",match,same,BETTER
+Table 3,A. Market Rebounds Nearhigh D10,71.24,"",72.92,"",large gap,71.18,"",small gap,71.18,"",small gap,same,BETTER
+Table 3,A. Market Rebounds Nearhigh WML* (D10*-D1*),5.49,"",5.51,"",match,5.49,"",match,5.49,"",match,same,same
+Table 3,A. Market Rebounds Momentum D1,-34.86,"",-34.84,"",match,-34.71,"",small gap,-34.71,"",small gap,same,worse
+Table 3,A. Market Rebounds Momentum D10,42.84,"",44.6,"",large gap,43.69,"",large gap,43.69,"",large gap,same,same
+Table 3,A. Market Rebounds Momentum WML* (D10*-D1*),77.7,"",79.44,"",large gap,78.4,"",large gap,78.4,"",large gap,same,same
+Table 3,A. Market Rebounds MAR D1,0.36,"",0.46,"",small gap,0.39,"",match,0.39,"",match,same,BETTER
+Table 3,A. Market Rebounds MAR D10,1.63,"",1.58,"",match,1.63,"",match,1.63,"",match,same,same
+Table 3,A. Market Rebounds MAR WML* (D10*-D1*),1.27,"",1.13,"",small gap,1.24,"",match,1.24,"",match,same,BETTER
+Table 3,A. Market Rebounds CAPM D1,-0.07,"",0.06,"",small gap,-0.03,"",match,-0.03,"",match,same,BETTER
+Table 3,A. Market Rebounds CAPM D10,-0.08,"",-0.07,"",match,-0.05,"",match,-0.05,"",match,same,same
+Table 3,A. Market Rebounds CAPM WML* (D10*-D1*),-0.01,"",-0.13,"",small gap,-0.02,"",match,-0.02,"",match,same,BETTER
+Table 3,A. Market Rebounds FF D1,-0.3,"",-0.2,"",small gap,-0.25,"",match,-0.25,"",match,same,BETTER
+Table 3,A. Market Rebounds FF D10,-0.13,"",-0.08,"",match,-0.08,"",match,-0.08,"",match,same,same
+Table 3,A. Market Rebounds FF WML* (D10*-D1*),0.18,"",0.13,"",match,0.17,"",match,0.17,"",match,same,same
+Table 3,B. Non-Rebounds Nearhigh D1,78.93,"",79.96,"",large gap,78.86,"",small gap,78.86,"",small gap,same,BETTER
+Table 3,B. Non-Rebounds Nearhigh D10,83.04,"",84.07,"",large gap,82.97,"",small gap,82.97,"",small gap,same,BETTER
+Table 3,B. Non-Rebounds Nearhigh WML* (D10*-D1*),4.11,"",4.11,"",match,4.12,"",match,4.12,"",match,same,same
+Table 3,B. Non-Rebounds Momentum D1,-17.71,"",-18.05,"",small gap,-17.6,"",small gap,-17.6,"",small gap,same,same
+Table 3,B. Non-Rebounds Momentum D10,123,"",124.34,"",large gap,123.83,"",large gap,123.83,"",large gap,same,same
+Table 3,B. Non-Rebounds Momentum WML* (D10*-D1*),140.71,"",142.39,"",large gap,141.42,"",large gap,141.42,"",large gap,same,same
+Table 3,B. Non-Rebounds MAR D1,-0.9,"",-0.86,"",match,-0.86,"",match,-0.86,"",match,same,same
+Table 3,B. Non-Rebounds MAR D10,0.5,"",0.54,"",match,0.49,"",match,0.49,"",match,same,same
+Table 3,B. Non-Rebounds MAR WML* (D10*-D1*),1.39,"",1.39,"",match,1.34,"",match,1.34,"",match,same,same
+Table 3,B. Non-Rebounds CAPM D1,-0.88,"",-0.87,"",match,-0.86,"",match,-0.86,"",match,same,same
+Table 3,B. Non-Rebounds CAPM D10,0.55,"",0.58,"",match,0.51,"",match,0.51,"",match,same,same
+Table 3,B. Non-Rebounds CAPM WML* (D10*-D1*),1.43,"",1.45,"",match,1.38,"",small gap,1.38,"",small gap,same,worse
+Table 3,B. Non-Rebounds FF D1,-0.9,"",-0.9,"",match,-0.87,"",match,-0.87,"",match,same,same
+Table 3,B. Non-Rebounds FF D10,0.54,"",0.58,"",match,0.51,"",match,0.51,"",match,same,same
+Table 3,B. Non-Rebounds FF WML* (D10*-D1*),1.44,"",1.48,"",match,1.38,"",small gap,1.38,"",small gap,same,worse
+Table 4,Model 1 Momentum coefficient (% per SD),-0.9,**,-0.92,**,match,-0.92,**,match,-0.92,**,match,same,same
+Table 4,Model 1 N. Obs. (avg stocks per regression),1867,"",1917,"",small gap,1917,"",small gap,1917,"",small gap,same,same
+Table 4,Model 1 Adj. R2 (%),3.03,"",3.15,"",small gap,3.15,"",small gap,3.15,"",small gap,same,same
+Table 4,Model 2 Momentum coefficient (% per SD),1.15,**,1.093,**,small gap,1.086,**,small gap,1.086,**,small gap,same,same
+Table 4,Model 2 Nearhigh coefficient (% per SD),-2.82,**,-2.827,**,match,-2.772,**,match,-2.772,**,match,same,same
+Table 4,Model 2 N. Obs. (avg stocks per regression),1867,"",1917,"",small gap,1917,"",small gap,1917,"",small gap,same,same
+Table 4,Model 2 Adj. R2 (%),6.77,"",7.12,"",small gap,6.93,"",small gap,6.93,"",small gap,same,same
+Table 4,Model 3 Momentum coefficient (% per SD),-0.47,*,-0.422,**,match,-0.419,**,small gap,-0.419,**,small gap,same,worse
+Table 4,Model 3 N. Obs. (avg stocks per regression),1309,"",1428,"",small gap,1413,"",small gap,1413,"",small gap,same,same
+Table 4,Model 3 Adj. R2 (%),11.91,"",13.49,"",large gap,13.53,"",large gap,13.53,"",large gap,same,same
+Table 4,Model 4 Momentum coefficient (% per SD),0.29,*,0.285,**,match,0.211,"",small gap,0.211,"",small gap,same,worse
+Table 4,Model 4 Nearhigh coefficient (% per SD),-1.18,**,-1.197,**,match,-1.029,**,small gap,-1.029,**,small gap,same,worse
+Table 4,Model 4 N. Obs. (avg stocks per regression),1309,"",1428,"",small gap,1413,"",small gap,1413,"",small gap,same,same
+Table 4,Model 4 Adj. R2 (%),12.49,"",14.14,"",large gap,14.15,"",large gap,14.15,"",large gap,same,same
+Table 4,Model 5 Momentum coefficient (% per SD),0.55,**,0.558,**,match,0.558,**,match,0.558,**,match,same,same
+Table 4,Model 5 N. Obs. (avg stocks per regression),2344,"",2403,"",small gap,2403,"",small gap,2403,"",small gap,same,same
+Table 4,Model 5 Adj. R2 (%),1.85,"",1.89,"",match,1.89,"",match,1.89,"",match,same,same
+Table 4,Model 6 Momentum coefficient (% per SD),0.44,**,0.418,**,match,0.425,**,match,0.425,**,match,same,same
+Table 4,Model 6 Nearhigh coefficient (% per SD),0.2,*,0.236,**,match,0.225,**,match,0.225,**,match,same,same
+Table 4,Model 6 N. Obs. (avg stocks per regression),2344,"",2403,"",small gap,2403,"",small gap,2403,"",small gap,same,same
+Table 4,Model 6 Adj. R2 (%),3.69,"",3.91,"",small gap,3.79,"",small gap,3.79,"",small gap,same,same
+Table 4,Model 7 Momentum coefficient (% per SD),0.48,**,0.483,**,match,0.482,**,match,0.482,**,match,same,same
+Table 4,Model 7 N. Obs. (avg stocks per regression),1630,"",1797,"",large gap,1781,"",small gap,1781,"",small gap,same,BETTER
+Table 4,Model 7 Adj. R2 (%),7.98,"",9.48,"",large gap,9.52,"",large gap,9.52,"",large gap,same,same
+Table 4,Model 8 Momentum coefficient (% per SD),0.33,**,0.337,**,match,0.324,**,match,0.324,**,match,same,same
+Table 4,Model 8 Nearhigh coefficient (% per SD),0.32,**,0.308,**,match,0.321,**,match,0.321,**,match,same,same
+Table 4,Model 8 N. Obs. (avg stocks per regression),1630,"",1797,"",large gap,1781,"",small gap,1781,"",small gap,same,BETTER
+Table 4,Model 8 Adj. R2 (%),8.45,"",9.97,"",large gap,9.99,"",large gap,9.99,"",large gap,same,same
+Table 4,Panel C Momentum (w/o Jan dummy),-0.04,"",-0.052,"",match,-0.112,"",small gap,-0.112,"",small gap,same,worse
+Table 4,Panel C Nearhigh (w/o Jan dummy),-1.5,**,-1.506,**,match,-1.35,**,small gap,-1.35,**,small gap,same,worse
+Table 4,Panel C Momentum (w/ Jan dummy),-0.03,"",-0.048,"",match,-0.109,"",small gap,-0.109,"",small gap,same,worse
+Table 4,Panel C Nearhigh (w/ Jan dummy),-1.48,**,-1.489,**,match,-1.332,**,small gap,-1.332,**,small gap,same,worse
+Table 5 (rebound avg),"WML All CRSP, rebound avg (t=-4.56)",-4.13,"",-4.092,"",match,-4.092,"",match,-4.092,"",match,same,same
+Table 5 (rebound avg),"WML All CRSP, non-rebound avg (t=10.56)",2.07,"",2.076,"",match,2.076,"",match,2.076,"",match,same,same
+Table 5 (rebound avg),"WML* All CRSP, rebound avg (t=2.57)",1.27,"",1.126,"",small gap,1.243,"",match,1.243,"",match,same,BETTER
+Table 5 (rebound avg),"WML* All CRSP, non-rebound avg (t=8.95)",1.39,"",1.394,"",match,1.344,"",match,1.344,"",match,same,same
+Table 5 (rebound avg),"V-WML All CRSP, rebound avg (t=-3.85)","","",-1.478,"",not comparable,-1.478,"",not comparable,-1.478,"",not comparable,"",""
+Table 5 (rebound avg),"V-WML All CRSP, non-rebound avg (t=11.83)","","",1.708,"",not comparable,1.708,"",not comparable,1.708,"",not comparable,"",""
+Table 6,WML model 1 (Intercept) (decimal),0.0115,**,0.0113,**,match,0.0113,**,match,0.0113,**,match,same,same
+Table 6,WML model 1 Mktret (decimal),0.046,"",0.0502,"",match,0.0502,"",match,0.0502,"",match,same,same
+Table 6,WML model 1 Mktret2 (decimal),-0.0859,*,-0.089,"",match,-0.089,"",match,-0.089,"",match,same,same
+Table 6,WML model 2 (Intercept) (decimal),0.0159,**,0.0193,**,match,0.0193,**,match,0.0193,**,match,same,same
+Table 6,WML model 2 Mktilliq (decimal),-0.0049,**,-0.0195,"",same sign (scale differs),-0.0195,"",same sign (scale differs),-0.0195,"",same sign (scale differs),same,same
+Table 6,WML model 3 (Intercept) (decimal),0.0172,**,0.018,**,match,0.018,**,match,0.018,**,match,same,same
+Table 6,WML model 3 Mktvol (decimal),-0.1847,*,-52.414,"",same sign (scale differs),-52.414,"",same sign (scale differs),-52.414,"",same sign (scale differs),same,same
+Table 6,WML model 4 (Intercept) (decimal),0.0145,**,0.0145,**,match,0.0145,**,match,0.0145,**,match,same,same
+Table 6,WML model 4 I_Jan (decimal),-0.0304,**,-0.0301,**,match,-0.0301,**,match,-0.0301,**,match,same,same
+Table 6,WML model 5 (Intercept) (decimal),0.0277,"",0.0323,"",match,0.0323,"",match,0.0323,"",match,same,same
+Table 6,WML model 5 Div (decimal),-1.2437,"",-0.7886,"",same sign (scale differs),-0.7886,"",same sign (scale differs),-0.7886,"",same sign (scale differs),same,same
+Table 6,WML model 5 Yld (decimal),0.4361,*,0.0037,"",same sign (scale differs),0.0037,"",same sign (scale differs),0.0037,"",same sign (scale differs),same,same
+Table 6,WML model 5 Term (decimal),0.5086,"",0.0026,"",same sign (scale differs),0.0026,"",same sign (scale differs),0.0026,"",same sign (scale differs),same,same
+Table 6,WML model 5 Def (decimal),-1.1199,"",-0.019,"",same sign (scale differs),-0.019,"",same sign (scale differs),-0.019,"",same sign (scale differs),same,same
+Table 6,WML* model 6 (Intercept) (decimal),0.015,**,0.0147,**,match,0.0145,**,match,0.0145,**,match,same,same
+Table 6,WML* model 6 Mktret (decimal),-0.0079,"",0.0012,"",match,9e-04,"",match,9e-04,"",match,same,same
+Table 6,WML* model 6 Mktret2 (decimal),-0.006,"",-0.0228,"",match,-0.0228,"",match,-0.0228,"",match,same,same
+Table 6,WML* model 7 (Intercept) (decimal),0.0131,**,0.0134,**,match,0.0125,**,match,0.0125,**,match,same,same
+Table 6,WML* model 7 Mktilliq (decimal),7e-04,"",5e-04,"",same sign (scale differs),0.0021,"",same sign (scale differs),0.0021,"",same sign (scale differs),same,same
+Table 6,WML* model 8 (Intercept) (decimal),0.0129,**,0.0136,**,match,0.0127,**,match,0.0127,**,match,same,same
+Table 6,WML* model 8 Mktvol (decimal),0.0304,"",-0.0176,"",opposite sign (scale differs),4.9506,"",same sign (scale differs),4.9506,"",same sign (scale differs),same,BETTER
+Table 6,WML* model 9 (Intercept) (decimal),0.0137,**,0.0136,**,match,0.0131,**,match,0.0131,**,match,same,same
+Table 6,WML* model 9 I_Jan (decimal),5e-04,"",-7e-04,"",match,0.002,"",match,0.002,"",match,same,same
+Table 6,WML* model 10 (Intercept) (decimal),0.0117,"",0.0118,"",match,0.0106,"",match,0.0106,"",match,same,same
+Table 6,WML* model 10 Div (decimal),-0.127,"",-0.3733,"",same sign (scale differs),-0.2835,"",same sign (scale differs),-0.2835,"",same sign (scale differs),same,same
+Table 6,WML* model 10 Yld (decimal),0.1823,"",0.0022,"",same sign (scale differs),0.0021,"",same sign (scale differs),0.0021,"",same sign (scale differs),same,same
+Table 6,WML* model 10 Term (decimal),0.3639,"",0.0043,"",same sign (scale differs),0.0036,"",same sign (scale differs),0.0036,"",same sign (scale differs),same,same
+Table 6,WML* model 10 Def (decimal),-1.1296,"",-0.0085,"",same sign (scale differs),-0.0075,"",same sign (scale differs),-0.0075,"",same sign (scale differs),same,same
+Table 6,model 1 N. obs.,1107,"",1107,"",match,1107,"",match,1107,"",match,same,same
+Table 6,model 1 Adj. R2 (%),1.61,"",1.81,"",small gap,1.81,"",small gap,1.81,"",small gap,same,same
+Table 6,model 2 N. obs.,1107,"",1107,"",match,1107,"",match,1107,"",match,same,same
+Table 6,model 2 Adj. R2 (%),4.02,"",3.26,"",large gap,3.26,"",large gap,3.26,"",large gap,same,same
+Table 6,model 3 N. obs.,1107,"",1107,"",match,1107,"",match,1107,"",match,same,same
+Table 6,model 3 Adj. R2 (%),0.95,"",1.2,"",small gap,1.2,"",small gap,1.2,"",small gap,same,same
+Table 6,model 4 N. obs.,1107,"",1107,"",match,1107,"",match,1107,"",match,same,same
+Table 6,model 4 Adj. R2 (%),1.12,"",1.14,"",match,1.14,"",match,1.14,"",match,same,same
+Table 6,model 5 N. obs.,434,"",435,"",match,435,"",match,435,"",match,same,same
+Table 6,model 5 Adj. R2 (%),1.32,"",1.3,"",match,1.3,"",match,1.3,"",match,same,same
+Table 6,model 6 N. obs.,1107,"",1107,"",match,1107,"",match,1107,"",match,same,same
+Table 6,model 6 Adj. R2 (%),0,"",0.09,"",small gap,0.09,"",small gap,0.09,"",small gap,same,same
+Table 6,model 7 N. obs.,1107,"",1107,"",match,1107,"",match,1107,"",match,same,same
+Table 6,model 7 Adj. R2 (%),0.12,"",-0.08,"",small gap,-0.01,"",small gap,-0.01,"",small gap,same,same
+Table 6,model 8 N. obs.,1107,"",1107,"",match,1107,"",match,1107,"",match,same,same
+Table 6,model 8 Adj. R2 (%),-0.03,"",-0.09,"",small gap,-0.06,"",match,-0.06,"",match,same,BETTER
+Table 6,model 9 N. obs.,1107,"",1107,"",match,1107,"",match,1107,"",match,same,same
+Table 6,model 9 Adj. R2 (%),-0.09,"",-0.09,"",match,-0.08,"",match,-0.08,"",match,same,same
+Table 6,model 10 N. obs.,434,"",435,"",match,435,"",match,435,"",match,same,same
+Table 6,model 10 Adj. R2 (%),0.36,"",0.17,"",small gap,0.03,"",small gap,0.03,"",small gap,same,same
+Table 7 (in-sample),WML Average [MAR],1.19,"",1.2016,"",match,1.2016,"",match,1.2016,"",match,same,same
+Table 7 (in-sample),WML Std Dev [MAR],7.51,"",7.5371,"",match,7.5371,"",match,7.5371,"",match,same,same
+Table 7 (in-sample),WML Skew [MAR],-1.8903,"",-1.9896,"",small gap,-1.9896,"",small gap,-1.9896,"",small gap,same,same
+Table 7 (in-sample),WML Kurt [MAR],17.3762,"",21.7093,"",large gap,21.7093,"",large gap,21.7093,"",large gap,same,same
+Table 7 (in-sample),WML Min [MAR],-74.06,"",-76.6045,"",large gap,-76.6045,"",large gap,-76.6045,"",large gap,same,same
+Table 7 (in-sample),WML Max [MAR],42.01,"",40.4369,"",large gap,40.4369,"",large gap,40.4369,"",large gap,same,same
+Table 7 (in-sample),WML Sharpe [MAR],0.1585,"",0.1594,"",match,0.1594,"",match,0.1594,"",match,same,same
+Table 7 (in-sample),WML* Average [MAR],1.37,"",1.3559,"",match,1.3292,"",match,1.3292,"",match,same,same
+Table 7 (in-sample),WML* Std Dev [MAR],4.96,"",5.0844,"",small gap,5.0605,"",small gap,5.0605,"",small gap,same,same
+Table 7 (in-sample),WML* Skew [MAR],0.1258,"",-0.0925,"",small gap,0.1592,"",match,0.1592,"",match,same,BETTER
+Table 7 (in-sample),WML* Kurt [MAR],4.4772,"",8.6866,"",large gap,9.1527,"",large gap,9.1527,"",large gap,same,same
+Table 7 (in-sample),WML* Min [MAR],-23.66,"",-32.3684,"",large gap,-30.9839,"",large gap,-30.9839,"",large gap,same,same
+Table 7 (in-sample),WML* Max [MAR],36.16,"",33.2703,"",large gap,37.5137,"",large gap,37.5137,"",large gap,same,same
+Table 7 (in-sample),WML* Sharpe [MAR],0.2762,"",0.2667,"",small gap,0.2627,"",small gap,0.2627,"",small gap,same,same
+Table 7 (in-sample),V-WML Average [MAR],1.24,"",1.2563,"",match,1.2563,"",match,1.2563,"",match,same,same
+Table 7 (in-sample),V-WML Std Dev [MAR],4.65,"",4.7122,"",small gap,4.7122,"",small gap,4.7122,"",small gap,same,same
+Table 7 (in-sample),V-WML Skew [MAR],-0.1251,"",-0.1366,"",match,-0.1366,"",match,-0.1366,"",match,same,same
+Table 7 (in-sample),V-WML Kurt [MAR],1.5593,"",4.5541,"",large gap,4.5541,"",large gap,4.5541,"",large gap,same,same
+Table 7 (in-sample),V-WML Min [MAR],-19.36,"",-19.1364,"",small gap,-19.1364,"",small gap,-19.1364,"",small gap,same,same
+Table 7 (in-sample),V-WML Max [MAR],21.96,"",21.838,"",small gap,21.838,"",small gap,21.838,"",small gap,same,same
+Table 7 (in-sample),V-WML Sharpe [MAR],0.2656,"",0.2666,"",match,0.2666,"",match,0.2666,"",match,same,same
+Table 7 (in-sample),WML Average [CAPM],1.4,"",1.4031,"",match,1.4031,"",match,1.4031,"",match,same,same
+Table 7 (in-sample),WML Std Dev [CAPM],7.02,"",7.0361,"",match,7.0361,"",match,7.0361,"",match,same,same
+Table 7 (in-sample),WML Skew [CAPM],-0.4955,"",-0.4839,"",match,-0.4839,"",match,-0.4839,"",match,same,same
+Table 7 (in-sample),WML Kurt [CAPM],5.4132,"",8.1964,"",large gap,8.1964,"",large gap,8.1964,"",large gap,same,same
+Table 7 (in-sample),WML Min [CAPM],-46.77,"",-47.7624,"",large gap,-47.7624,"",large gap,-47.7624,"",large gap,same,same
+Table 7 (in-sample),WML Max [CAPM],41.32,"",39.6857,"",large gap,39.6857,"",large gap,39.6857,"",large gap,same,same
+Table 7 (in-sample),WML Sharpe [CAPM],0.1994,"",0.1994,"",match,0.1994,"",match,0.1994,"",match,same,same
+Table 7 (in-sample),WML* Average [CAPM],1.22,"",1.2296,"",match,1.1787,"",match,1.1787,"",match,same,same
+Table 7 (in-sample),WML* Std Dev [CAPM],4.91,"",5.0878,"",small gap,5.0414,"",small gap,5.0414,"",small gap,same,same
+Table 7 (in-sample),WML* Skew [CAPM],0.1798,"",-0.0123,"",small gap,0.269,"",small gap,0.269,"",small gap,same,same
+Table 7 (in-sample),WML* Kurt [CAPM],3.6307,"",7.7584,"",large gap,8.1482,"",large gap,8.1482,"",large gap,same,same
+Table 7 (in-sample),WML* Min [CAPM],-20.35,"",-29.4377,"",large gap,-27.1166,"",large gap,-27.1166,"",large gap,same,same
+Table 7 (in-sample),WML* Max [CAPM],34.66,"",31.7806,"",large gap,35.9032,"",large gap,35.9032,"",large gap,same,same
+Table 7 (in-sample),WML* Sharpe [CAPM],0.2485,"",0.2417,"",small gap,0.2338,"",small gap,0.2338,"",small gap,same,same
+Table 7 (in-sample),V-WML Average [CAPM],1.28,"",1.3091,"",match,1.3091,"",match,1.3091,"",match,same,same
+Table 7 (in-sample),V-WML Std Dev [CAPM],4.62,"",4.6942,"",small gap,4.6942,"",small gap,4.6942,"",small gap,same,same
+Table 7 (in-sample),V-WML Skew [CAPM],0.0376,"",0.0332,"",match,0.0332,"",match,0.0332,"",match,same,same
+Table 7 (in-sample),V-WML Kurt [CAPM],1.016,"",3.9569,"",large gap,3.9569,"",large gap,3.9569,"",large gap,same,same
+Table 7 (in-sample),V-WML Min [CAPM],-16.28,"",-16.1786,"",small gap,-16.1786,"",small gap,-16.1786,"",small gap,same,same
+Table 7 (in-sample),V-WML Max [CAPM],21.33,"",21.1152,"",small gap,21.1152,"",small gap,21.1152,"",small gap,same,same
+Table 7 (in-sample),V-WML Sharpe [CAPM],0.2773,"",0.2789,"",match,0.2789,"",match,0.2789,"",match,same,same
+Table 7 (in-sample),WML Average [FF],1.43,"",1.4442,"",match,1.4442,"",match,1.4442,"",match,same,same
+Table 7 (in-sample),WML Std Dev [FF],6.82,"",6.85,"",match,6.85,"",match,6.85,"",match,same,same
+Table 7 (in-sample),WML Skew [FF],-0.506,"",-0.466,"",match,-0.466,"",match,-0.466,"",match,same,same
+Table 7 (in-sample),WML Kurt [FF],7.1245,"",8.9226,"",large gap,8.9226,"",large gap,8.9226,"",large gap,same,same
+Table 7 (in-sample),WML Min [FF],-49.84,"",-46.5781,"",large gap,-46.5781,"",large gap,-46.5781,"",large gap,same,same
+Table 7 (in-sample),WML Max [FF],39.67,"",36.9806,"",large gap,36.9806,"",large gap,36.9806,"",large gap,same,same
+Table 7 (in-sample),WML Sharpe [FF],0.2097,"",0.2108,"",match,0.2108,"",match,0.2108,"",match,same,same
+Table 7 (in-sample),WML* Average [FF],1.26,"",1.2897,"",match,1.208,"",small gap,1.208,"",small gap,same,worse
+Table 7 (in-sample),WML* Std Dev [FF],4.68,"",4.773,"",small gap,4.7673,"",small gap,4.7673,"",small gap,same,same
+Table 7 (in-sample),WML* Skew [FF],0.3307,"",0.207,"",small gap,0.4424,"",small gap,0.4424,"",small gap,same,same
+Table 7 (in-sample),WML* Kurt [FF],3.3231,"",6.2749,"",large gap,7.3146,"",large gap,7.3146,"",large gap,same,same
+Table 7 (in-sample),WML* Min [FF],-22.88,"",-23.7186,"",large gap,-23.9677,"",large gap,-23.9677,"",large gap,same,same
+Table 7 (in-sample),WML* Max [FF],26.26,"",26.445,"",small gap,29.8578,"",large gap,29.8578,"",large gap,same,worse
+Table 7 (in-sample),WML* Sharpe [FF],0.2692,"",0.2702,"",match,0.2534,"",small gap,0.2534,"",small gap,same,worse
+Table 7 (in-sample),V-WML Average [FF],1.33,"",1.3608,"",match,1.3608,"",match,1.3608,"",match,same,same
+Table 7 (in-sample),V-WML Std Dev [FF],4.65,"",4.734,"",small gap,4.734,"",small gap,4.734,"",small gap,same,same
+Table 7 (in-sample),V-WML Skew [FF],-0.0822,"",-0.0714,"",match,-0.0714,"",match,-0.0714,"",match,same,same
+Table 7 (in-sample),V-WML Kurt [FF],2.3828,"",5.1391,"",large gap,5.1391,"",large gap,5.1391,"",large gap,same,same
+Table 7 (in-sample),V-WML Min [FF],-27.96,"",-27.8794,"",small gap,-27.8794,"",small gap,-27.8794,"",small gap,same,same
+Table 7 (in-sample),V-WML Max [FF],22.69,"",22.4058,"",small gap,22.4058,"",small gap,22.4058,"",small gap,same,same
+Table 7 (in-sample),V-WML Sharpe [FF],0.2858,"",0.2875,"",match,0.2875,"",match,0.2875,"",match,same,same
+OOS Apr2022-Dec2025 (45 mo.),WML Average [MAR],"","",1.3098,"",not comparable,1.3098,"",not comparable,1.3098,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),WML Std Dev [MAR],"","",8.477,"",not comparable,8.477,"",not comparable,8.477,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),WML Sharpe [MAR],"","",0.1545,"",not comparable,0.1545,"",not comparable,0.1545,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),WML* Average [MAR],"","",1.2013,"",not comparable,1.3352,"",not comparable,1.3352,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),WML* Std Dev [MAR],"","",6.5266,"",not comparable,6.4451,"",not comparable,6.4451,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),WML* Sharpe [MAR],"","",0.1841,"",not comparable,0.2072,"",not comparable,0.2072,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),V-WML Average [MAR],"","",0.4748,"",not comparable,0.4748,"",not comparable,0.4748,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),V-WML Std Dev [MAR],"","",2.9469,"",not comparable,2.9469,"",not comparable,2.9469,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),V-WML Sharpe [MAR],"","",0.1611,"",not comparable,0.1611,"",not comparable,0.1611,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),WML Average [CAPM],"","",1.4317,"",not comparable,1.4317,"",not comparable,1.4317,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),WML Std Dev [CAPM],"","",8.4318,"",not comparable,8.4318,"",not comparable,8.4318,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),WML Sharpe [CAPM],"","",0.1698,"",not comparable,0.1698,"",not comparable,0.1698,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),WML* Average [CAPM],"","",0.9389,"",not comparable,1.0478,"",not comparable,1.0478,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),WML* Std Dev [CAPM],"","",6.2884,"",not comparable,6.1561,"",not comparable,6.1561,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),WML* Sharpe [CAPM],"","",0.1493,"",not comparable,0.1702,"",not comparable,0.1702,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),V-WML Average [CAPM],"","",0.4774,"",not comparable,0.4774,"",not comparable,0.4774,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),V-WML Std Dev [CAPM],"","",2.9427,"",not comparable,2.9427,"",not comparable,2.9427,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),V-WML Sharpe [CAPM],"","",0.1622,"",not comparable,0.1622,"",not comparable,0.1622,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),WML Average [FF],"","",0.8742,"",not comparable,0.8742,"",not comparable,0.8742,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),WML Std Dev [FF],"","",8.53,"",not comparable,8.53,"",not comparable,8.53,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),WML Sharpe [FF],"","",0.1025,"",not comparable,0.1025,"",not comparable,0.1025,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),WML* Average [FF],"","",1.0779,"",not comparable,1.1917,"",not comparable,1.1917,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),WML* Std Dev [FF],"","",6.431,"",not comparable,6.2633,"",not comparable,6.2633,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),WML* Sharpe [FF],"","",0.1676,"",not comparable,0.1903,"",not comparable,0.1903,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),V-WML Average [FF],"","",0.286,"",not comparable,0.286,"",not comparable,0.286,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),V-WML Std Dev [FF],"","",2.9277,"",not comparable,2.9277,"",not comparable,2.9277,"",not comparable,"",""
+OOS Apr2022-Dec2025 (45 mo.),V-WML Sharpe [FF],"","",0.0977,"",not comparable,0.0977,"",not comparable,0.0977,"",not comparable,"",""
+Table 8,Long (Winner) Market cap ($B),0.2397,"",0.2382,"",match,0.2382,"",match,0.2382,"",match,same,same
+Table 8,Long (Winner) Stock share turnover,0.1243,"",0.0875,"",match,0.0875,"",match,0.0875,"",match,same,same
+Table 8,Long (Winner) Amihud illiquidity,1.343,"",1.8834,"",large gap,1.4511,"",small gap,1.8834,"",large gap,worse,same
+Table 8,Long (Winner) Bid-ask spread (%),0.9077,"",0.7853,"",small gap,0.7853,"",small gap,0.7853,"",small gap,same,same
+Table 8,Long (Winner) Portfolio monthly turnover,0.3609,"",0.3603,"",match,0.3603,"",match,0.3603,"",match,same,same
+Table 8,Short (Loser) Market cap ($B),0.1336,"",0.1321,"",match,0.1321,"",match,0.1321,"",match,same,same
+Table 8,Short (Loser) Stock share turnover,0.1116,"",0.0693,"",match,0.0693,"",match,0.0693,"",match,same,same
+Table 8,Short (Loser) Amihud illiquidity,1.5926,"",3.843,"",large gap,2.9483,"",large gap,3.843,"",large gap,same,same
+Table 8,Short (Loser) Bid-ask spread (%),0.9939,"",1.135,"",small gap,1.135,"",small gap,1.135,"",small gap,same,same
+Table 8,Short (Loser) Portfolio monthly turnover,0.4158,"",0.412,"",match,0.412,"",match,0.412,"",match,same,same
+Table 8,Long (Winner*) Market cap ($B),0.2284,"",0.2017,"",match,0.1984,"",match,0.1984,"",match,same,same
+Table 8,Long (Winner*) Stock share turnover,0.1478,"",0.0885,"",small gap,0.0883,"",small gap,0.0883,"",small gap,same,same
+Table 8,Long (Winner*) Amihud illiquidity,2.4188,"",2.3972,"",match,1.8734,"",large gap,2.4329,"",match,BETTER,same
+Table 8,Long (Winner*) Bid-ask spread (%),1.0653,"",0.8459,"",small gap,0.8535,"",small gap,0.8535,"",small gap,same,same
+Table 8,Long (Winner*) Portfolio monthly turnover,0.5301,"",0.5185,"",match,0.5251,"",match,0.5251,"",match,same,same
+Table 8,Short (Loser*) Market cap ($B),0.2583,"",0.1944,"",small gap,0.1919,"",small gap,0.1919,"",small gap,same,same
+Table 8,Short (Loser*) Stock share turnover,0.0872,"",0.0486,"",match,0.0499,"",match,0.0499,"",match,same,same
+Table 8,Short (Loser*) Amihud illiquidity,2.0282,"",2.923,"",large gap,2.3365,"",large gap,2.9997,"",large gap,same,same
+Table 8,Short (Loser*) Bid-ask spread (%),0.8511,"",0.9075,"",small gap,0.9119,"",small gap,0.9119,"",small gap,same,same
+Table 8,Short (Loser*) Portfolio monthly turnover,0.7283,"",0.7027,"",match,0.7145,"",match,0.7145,"",match,same,same
+Table A1,Jul 1932 WML excess,-74.06,"",-76.6,"",large gap,-76.6,"",large gap,-76.6,"",large gap,same,same
+Table A1,Jul 1932 WML* excess,-9.61,"",-25.17,"",large gap,-19,"",large gap,-19,"",large gap,same,same
+Table A1,Jul 1932 WML CAPM,-46.77,"",-47.76,"",large gap,-47.76,"",large gap,-47.76,"",large gap,same,same
+Table A1,Jul 1932 WML* CAPM,-10.57,"",-29.44,"",large gap,-21.62,"",large gap,-21.62,"",large gap,same,same
+Table A1,Jul 1932 WML FF,-9.16,"",-13.86,"",large gap,-13.86,"",large gap,-13.86,"",large gap,same,same
+Table A1,Jul 1932 WML* FF,2.26,"",-17.12,"",large gap,-8.01,"",large gap,-8.01,"",large gap,same,same
+Table A1,Aug 1932 WML excess,-65.9,"",-67.85,"",large gap,-67.85,"",large gap,-67.85,"",large gap,same,same
+Table A1,Aug 1932 WML* excess,-22.92,"",-32.37,"",large gap,-30.98,"",large gap,-30.98,"",large gap,same,same
+Table A1,Aug 1932 WML CAPM,-22.04,"",-21.84,"",small gap,-21.84,"",small gap,-21.84,"",small gap,same,same
+Table A1,Aug 1932 WML* CAPM,-20.35,"",-27.93,"",large gap,-27.12,"",large gap,-27.12,"",large gap,same,same
+Table A1,Aug 1932 WML FF,14.86,"",13.57,"",large gap,13.57,"",large gap,13.57,"",large gap,same,same
+Table A1,Aug 1932 WML* FF,-12.67,"",-15.74,"",large gap,-18.8,"",large gap,-18.8,"",large gap,same,same
+Table A1,Jan 2001 WML excess,-38.55,"",-35.62,"",large gap,-35.62,"",large gap,-35.62,"",large gap,same,same
+Table A1,Jan 2001 WML* excess,-11.89,"",-12.53,"",large gap,-10.09,"",large gap,-10.09,"",large gap,same,same
+Table A1,Jan 2001 WML CAPM,-40.89,"",-37.98,"",large gap,-37.98,"",large gap,-37.98,"",large gap,same,same
+Table A1,Jan 2001 WML* CAPM,-15.63,"",-16.46,"",large gap,-14.07,"",large gap,-14.07,"",large gap,same,same
+Table A1,Jan 2001 WML FF,-49.84,"",-46.58,"",large gap,-46.58,"",large gap,-46.58,"",large gap,same,same
+Table A1,Jan 2001 WML* FF,-22.88,"",-23.72,"",large gap,-21.5,"",large gap,-21.5,"",large gap,same,same
+Table A1,Apr 2009 WML excess,-35.42,"",-35.76,"",small gap,-35.76,"",small gap,-35.76,"",small gap,same,same
+Table A1,Apr 2009 WML* excess,-9.02,"",-9.12,"",small gap,-9.07,"",small gap,-9.07,"",small gap,same,same
+Table A1,Apr 2009 WML CAPM,-29.12,"",-29.36,"",small gap,-29.36,"",small gap,-29.36,"",small gap,same,same
+Table A1,Apr 2009 WML* CAPM,-10.77,"",-10.54,"",small gap,-10.7,"",small gap,-10.7,"",small gap,same,same
+Table A1,Apr 2009 WML FF,-24.87,"",-24.52,"",small gap,-24.52,"",small gap,-24.52,"",small gap,same,same
+Table A1,Apr 2009 WML* FF,-7.6,"",-8.39,"",large gap,-8.46,"",large gap,-8.46,"",large gap,same,same
+Table A1,Jun 1938 WML excess,-34.34,"",-34.26,"",small gap,-34.26,"",small gap,-34.26,"",small gap,same,same
+Table A1,Jun 1938 WML* excess,-4.63,"",-3.27,"",large gap,-4.06,"",large gap,-4.06,"",large gap,same,same
+Table A1,Jun 1938 WML CAPM,-27.63,"",-27.3,"",small gap,-27.3,"",small gap,-27.3,"",small gap,same,same
+Table A1,Jun 1938 WML* CAPM,-9.41,"",-9.56,"",small gap,-9.26,"",small gap,-9.26,"",small gap,same,same
+Table A1,Jun 1938 WML FF,-26.94,"",-26.23,"",large gap,-26.23,"",large gap,-26.23,"",large gap,same,same
+Table A1,Jun 1938 WML* FF,-8.43,"",-8.4,"",match,-7.77,"",large gap,-7.77,"",large gap,same,worse
+Table A1,Sep 1939 WML excess,-30.67,"",-30.28,"",small gap,-30.28,"",small gap,-30.28,"",small gap,same,same
+Table A1,Sep 1939 WML* excess,7.15,"",5.99,"",large gap,8.63,"",large gap,8.63,"",large gap,same,same
+Table A1,Sep 1939 WML CAPM,-20.93,"",-20.68,"",small gap,-20.68,"",small gap,-20.68,"",small gap,same,same
+Table A1,Sep 1939 WML* CAPM,4.67,"",2.6,"",large gap,5.55,"",large gap,5.55,"",large gap,same,same
+Table A1,Sep 1939 WML FF,-42.42,"",-41.67,"",large gap,-41.67,"",large gap,-41.67,"",large gap,same,same
+Table A1,Sep 1939 WML* FF,-11.86,"",-13.29,"",large gap,-12.66,"",large gap,-12.66,"",large gap,same,same
+Table A1,Jun 1931 WML excess,-29.93,"",-29.42,"",large gap,-29.42,"",large gap,-29.42,"",large gap,same,same
+Table A1,Jun 1931 WML* excess,1.27,"",3.21,"",large gap,-4.67,"",large gap,-4.67,"",large gap,same,same
+Table A1,Jun 1931 WML CAPM,-24.85,"",-23.96,"",large gap,-23.96,"",large gap,-23.96,"",large gap,same,same
+Table A1,Jun 1931 WML* CAPM,-2.19,"",-0.2,"",large gap,-8.32,"",large gap,-8.32,"",large gap,same,same
+Table A1,Jun 1931 WML FF,-17.84,"",-18.32,"",small gap,-18.32,"",small gap,-18.32,"",small gap,same,same
+Table A1,Jun 1931 WML* FF,4.59,"",7.95,"",large gap,-1.94,"",large gap,-1.94,"",large gap,same,same
+Table A1,Apr 1933 WML excess,-27.01,"",-25.69,"",large gap,-25.69,"",large gap,-25.69,"",large gap,same,same
+Table A1,Apr 1933 WML* excess,-0.24,"",4.63,"",large gap,7.13,"",large gap,7.13,"",large gap,same,same
+Table A1,Apr 1933 WML CAPM,27.64,"",29.98,"",large gap,29.98,"",large gap,29.98,"",large gap,same,same
+Table A1,Apr 1933 WML* CAPM,10.36,"",18.97,"",large gap,20.83,"",large gap,20.83,"",large gap,same,same
+Table A1,Apr 1933 WML FF,24.36,"",26.64,"",large gap,26.64,"",large gap,26.64,"",large gap,same,same
+Table A1,Apr 1933 WML* FF,10.44,"",17.65,"",large gap,19.81,"",large gap,19.81,"",large gap,same,same
+Table A1,Feb 2021 WML excess,-21.81,"",-21.89,"",small gap,-21.89,"",small gap,-21.89,"",small gap,same,same
+Table A1,Feb 2021 WML* excess,-11.29,"",-12.41,"",large gap,-11.66,"",small gap,-11.66,"",small gap,same,BETTER
+Table A1,Feb 2021 WML CAPM,-20.13,"",-20.27,"",small gap,-20.27,"",small gap,-20.27,"",small gap,same,same
+Table A1,Feb 2021 WML* CAPM,-11.74,"",-12.76,"",large gap,-12.05,"",small gap,-12.05,"",small gap,same,BETTER
+Table A1,Feb 2021 WML FF,-11.74,"",-11.67,"",small gap,-11.67,"",small gap,-11.67,"",small gap,same,same
+Table A1,Feb 2021 WML* FF,-8.64,"",-9.15,"",large gap,-8.93,"",small gap,-8.93,"",small gap,same,BETTER
+Table A1,Mar 2000 WML excess,-20.37,"",-19.75,"",large gap,-19.75,"",large gap,-19.75,"",large gap,same,same
+Table A1,Mar 2000 WML* excess,-6.42,"",-6.46,"",match,-6.68,"",small gap,-6.68,"",small gap,same,worse
+Table A1,Mar 2000 WML CAPM,-21.96,"",-21.47,"",small gap,-21.47,"",small gap,-21.47,"",small gap,same,same
+Table A1,Mar 2000 WML* CAPM,-9.66,"",-9.63,"",match,-10.14,"",small gap,-10.14,"",small gap,same,worse
+Table A1,Mar 2000 WML FF,0.44,"",2.45,"",large gap,2.45,"",large gap,2.45,"",large gap,same,same
+Table A1,Mar 2000 WML* FF,12.05,"",13.65,"",large gap,14.35,"",large gap,14.35,"",large gap,same,same
+Table A1,Average WML excess,-37.8,"",-37.71,"",small gap,-37.71,"",small gap,-37.71,"",small gap,same,same
+Table A1,Average WML* excess,-6.76,"",-8.75,"",large gap,-8.05,"",large gap,-8.05,"",large gap,same,same
+Table A1,Average WML CAPM,-22.67,"",-22.06,"",large gap,-22.06,"",large gap,-22.06,"",large gap,same,same
+Table A1,Average WML* CAPM,-7.53,"",-9.49,"",large gap,-8.69,"",large gap,-8.69,"",large gap,same,same
+Table A1,Average WML FF,-14.32,"",-14.02,"",small gap,-14.02,"",small gap,-14.02,"",small gap,same,same
+Table A1,Average WML* FF,-4.27,"",-5.66,"",large gap,-5.39,"",large gap,-5.39,"",large gap,same,same
+Table A1,crash months in paper's list (count of 10),10,"",10,"",match,10,"",match,10,"",match,same,same
+Table A2,1932-07 Momentum (% per SD),-3.7,"",-7.4099,"",large gap,-8.1213,"",large gap,-8.1213,"",large gap,same,same
+Table A2,1932-07 Nearhigh (% per SD),-5.9,"",2.3676,"",large gap,3.0823,"",large gap,3.0823,"",large gap,same,same
+Table A2,1932-08 Momentum (% per SD),4.87,"",4.5948,"",small gap,5.4052,"",large gap,5.4052,"",large gap,same,worse
+Table A2,1932-08 Nearhigh (% per SD),-22.11,**,-16.3025,**,large gap,-16.5157,**,large gap,-16.5157,**,large gap,same,same
+Table A2,2001-01 Momentum (% per SD),-0.84,"",-1.9067,**,large gap,-1.8452,**,large gap,-1.8452,**,large gap,same,same
+Table A2,2001-01 Nearhigh (% per SD),-5.95,**,-5.5391,**,small gap,-5.5293,**,small gap,-5.5293,**,small gap,same,same
+Table A2,2009-04 Momentum (% per SD),-1.81,*,-1.8296,"",match,-1.9886,"",small gap,-1.9886,"",small gap,same,worse
+Table A2,2009-04 Nearhigh (% per SD),-6.34,**,-6.1444,**,small gap,-5.8726,**,small gap,-5.8726,**,small gap,same,same
+Table A2,1938-06 Momentum (% per SD),-3.46,*,-1.7826,"",large gap,-3.0701,"",small gap,-3.0701,"",small gap,same,BETTER
+Table A2,1938-06 Nearhigh (% per SD),-4.07,*,-5.2519,*,large gap,-3.5121,"",large gap,-3.5121,"",large gap,same,same
+Table A2,1939-09 Momentum (% per SD),2.23,"",2.0877,"",small gap,2.0192,"",small gap,2.0192,"",small gap,same,same
+Table A2,1939-09 Nearhigh (% per SD),-17.83,**,-18.5198,**,large gap,-16.9526,**,large gap,-16.9526,**,large gap,same,same
+Table A2,1931-06 Momentum (% per SD),-3.29,"",-3.9232,"",large gap,-4.8702,"",large gap,-4.8702,"",large gap,same,same
+Table A2,1931-06 Nearhigh (% per SD),3.78,"",3.0757,"",large gap,4.2701,"",small gap,4.2701,"",small gap,same,BETTER
+Table A2,1933-04 Momentum (% per SD),-2.58,"",0.0351,"",large gap,-0.2888,"",large gap,-0.2888,"",large gap,same,same
+Table A2,1933-04 Nearhigh (% per SD),-2.56,"",-3.2543,"",large gap,-2.1415,"",small gap,-2.1415,"",small gap,same,BETTER
+Table A2,2021-02 Momentum (% per SD),-1.43,**,-0.8449,"",large gap,-0.8569,"",large gap,-0.8569,"",large gap,same,same
+Table A2,2021-02 Nearhigh (% per SD),-0.98,*,-0.3165,"",large gap,-0.2667,"",large gap,-0.2667,"",large gap,same,same
+Table A2,2000-03 Momentum (% per SD),-0.01,"",0.0302,"",match,0.0129,"",match,0.0129,"",match,same,same
+Table A2,2000-03 Nearhigh (% per SD),0.38,"",0.0453,"",small gap,0.1777,"",small gap,0.1777,"",small gap,same,same
+Table A3,Non-financial (SIC not 6000-6999) Momentum (% per SD),0.28,*,0.271,*,match,0.197,"",small gap,0.197,"",small gap,same,worse
+Table A3,Non-financial (SIC not 6000-6999) Nearhigh (% per SD),-1.16,**,-1.188,**,match,-1.025,**,small gap,-1.025,**,small gap,same,worse
+Table A3,NYSE Momentum (% per SD),0.27,"",0.227,"",match,0.157,"",small gap,0.157,"",small gap,same,worse
+Table A3,NYSE Nearhigh (% per SD),-1.25,**,-1.249,**,match,-1.09,**,small gap,-1.09,**,small gap,same,worse
+Table A3,AMEX Momentum (% per SD),0.26,"",0.176,"",small gap,0.341,"",small gap,0.11,"",small gap,same,same
+Table A3,AMEX Nearhigh (% per SD),-0.9,"",-0.278,"",large gap,-0.81,"",small gap,-0.149,"",large gap,worse,same
+Table A3,NASDAQ Momentum (% per SD),0.38,*,0.337,**,match,0.295,*,small gap,0.295,*,small gap,same,worse
+Table A3,NASDAQ Nearhigh (% per SD),-1.18,**,-1.365,**,small gap,-1.27,**,small gap,-1.27,**,small gap,same,same
+Table A3,1930-1949 Momentum (% per SD),0.08,"",0.197,"",small gap,0.08,"",match,0.08,"",match,same,BETTER
+Table A3,1930-1949 Nearhigh (% per SD),-1.42,*,-1.334,*,small gap,-1.06,*,small gap,-1.06,*,small gap,same,same
+Table A3,1950-1969 Momentum (% per SD),0.27,**,0.305,*,match,0.249,"",match,0.249,"",match,same,same
+Table A3,1950-1969 Nearhigh (% per SD),-0.34,"",-0.497,"",small gap,-0.386,"",match,-0.386,"",match,same,BETTER
+Table A3,1970-1989 Momentum (% per SD),0.56,"",0.545,*,match,0.451,"",small gap,0.451,"",small gap,same,worse
+Table A3,1970-1989 Nearhigh (% per SD),-0.71,"",-0.875,**,small gap,-0.679,*,match,-0.679,*,match,same,BETTER
+Table A3,1990-2009 Momentum (% per SD),0.34,"",0.182,"",small gap,0.15,"",small gap,0.15,"",small gap,same,same
+Table A3,1990-2009 Nearhigh (% per SD),-1.73,**,-1.706,**,match,-1.629,**,small gap,-1.629,**,small gap,same,worse
+Table A3,2010-2022 Momentum (% per SD),0.39,"",0.192,"",small gap,0.193,"",small gap,0.193,"",small gap,same,same
+Table A3,2010-2022 Nearhigh (% per SD),-1.99,**,-1.857,**,small gap,-1.823,**,small gap,-1.823,**,small gap,same,same
+Table A3,"r[t-12,t-1] (no skip month) Momentum (% per SD)",0.39,**,0.369,**,match,0.283,**,small gap,0.283,**,small gap,same,worse
+Table A3,"r[t-12,t-1] (no skip month) Nearhigh (% per SD)",-1.27,**,-1.261,**,match,-1.088,**,small gap,-1.088,**,small gap,same,worse
+Table A3,"r[t-6,t-2] (recent 6m) Momentum (% per SD)",0,"",0.002,"",match,-0.102,"",small gap,-0.102,"",small gap,same,worse
+Table A3,"r[t-6,t-2] (recent 6m) Nearhigh (% per SD)",-0.93,**,-0.955,**,match,-0.755,**,small gap,-0.755,**,small gap,same,worse
+Table A3,"r[t-12,t-7] (intermediate 6m) Momentum (% per SD)",0.07,"",0.077,"",match,0.068,"",match,0.068,"",match,same,same
+Table A3,"r[t-12,t-7] (intermediate 6m) Nearhigh (% per SD)",-0.97,**,-0.99,**,match,-0.889,**,small gap,-0.889,**,small gap,same,worse
+Table A3,13-week (3m) high Momentum (% per SD),-0.29,"",-0.263,"",match,-0.276,*,match,-0.276,*,match,same,same
+Table A3,13-week (3m) high Nearhigh (% per SD),-0.87,**,-0.739,**,small gap,-0.654,**,small gap,-0.654,**,small gap,same,same
+Table A3,26-week (6m) high Momentum (% per SD),-0.09,"",-0.08,"",match,-0.109,"",match,-0.109,"",match,same,same
+Table A3,26-week (6m) high Nearhigh (% per SD),-0.95,**,-0.891,**,small gap,-0.797,**,small gap,-0.797,**,small gap,same,same
+Table A3,104-week (24m) high Momentum (% per SD),0.02,"",0.139,"",small gap,0.037,"",match,0.037,"",match,same,BETTER
+Table A3,104-week (24m) high Nearhigh (% per SD),-0.83,**,-1.021,**,small gap,-0.813,**,match,-0.813,**,match,same,BETTER
+Table A3,"EW market (past 1y, EW) Momentum (% per SD)",0.49,**,0.331,**,small gap,0.264,*,small gap,0.264,*,small gap,same,same
+Table A3,"EW market (past 1y, EW) Nearhigh (% per SD)",-1.37,**,-1.218,**,small gap,-1.063,**,small gap,-1.063,**,small gap,same,same
+Table A3,past 2-year market Momentum (% per SD),0.46,**,0.294,"",small gap,0.225,"",small gap,0.225,"",small gap,same,same
+Table A3,past 2-year market Nearhigh (% per SD),-1.22,**,-1.43,**,small gap,-1.251,**,match,-1.251,**,match,same,BETTER
+Table A3,past 3-year market Momentum (% per SD),0.34,*,0.296,*,match,0.264,"",small gap,0.264,"",small gap,same,worse
+Table A3,past 3-year market Nearhigh (% per SD),-1.32,**,-1.189,**,small gap,-1.069,**,small gap,-1.069,**,small gap,same,same
+Table A4,1930-1949 WML Average,0.49,"",0.313,"",small gap,0.313,"",small gap,0.313,"",small gap,same,same
+Table A4,1930-1949 WML Std Dev,10.17,"",10.361,"",small gap,10.361,"",small gap,10.361,"",small gap,same,same
+Table A4,1930-1949 WML Sharpe,0.0481,"",0.03,"",small gap,0.03,"",small gap,0.03,"",small gap,same,same
+Table A4,1930-1949 WML* Average,1.74,"",1.624,"",small gap,1.557,"",small gap,1.557,"",small gap,same,same
+Table A4,1930-1949 WML* Std Dev,5.24,"",5.664,"",small gap,5.717,"",small gap,5.717,"",small gap,same,same
+Table A4,1930-1949 WML* Sharpe,0.3318,"",0.287,"",large gap,0.272,"",large gap,0.272,"",large gap,same,same
+Table A4,1950-1969 WML Average,1.5,"",1.533,"",match,1.533,"",match,1.533,"",match,same,same
+Table A4,1950-1969 WML Std Dev,4.32,"",4.316,"",match,4.316,"",match,4.316,"",match,same,same
+Table A4,1950-1969 WML Sharpe,0.3467,"",0.355,"",small gap,0.355,"",small gap,0.355,"",small gap,same,same
+Table A4,1950-1969 WML* Average,1.57,"",1.542,"",match,1.539,"",match,1.539,"",match,same,same
+Table A4,1950-1969 WML* Std Dev,3.86,"",3.79,"",small gap,3.833,"",match,3.833,"",match,same,BETTER
+Table A4,1950-1969 WML* Sharpe,0.4073,"",0.407,"",match,0.402,"",small gap,0.402,"",small gap,same,worse
+Table A4,1970-1989 WML Average,1.61,"",1.639,"",match,1.639,"",match,1.639,"",match,same,same
+Table A4,1970-1989 WML Std Dev,5.95,"",5.923,"",match,5.923,"",match,5.923,"",match,same,same
+Table A4,1970-1989 WML Sharpe,0.2705,"",0.277,"",small gap,0.277,"",small gap,0.277,"",small gap,same,same
+Table A4,1970-1989 WML* Average,1.46,"",1.467,"",match,1.415,"",match,1.415,"",match,same,same
+Table A4,1970-1989 WML* Std Dev,4.37,"",4.42,"",match,4.341,"",match,4.341,"",match,same,same
+Table A4,1970-1989 WML* Sharpe,0.3331,"",0.332,"",match,0.326,"",small gap,0.326,"",small gap,same,worse
+Table A4,1990-2009 WML Average,1.44,"",1.536,"",small gap,1.536,"",small gap,1.536,"",small gap,same,same
+Table A4,1990-2009 WML Std Dev,8.82,"",8.736,"",small gap,8.736,"",small gap,8.736,"",small gap,same,same
+Table A4,1990-2009 WML Sharpe,0.1635,"",0.176,"",small gap,0.176,"",small gap,0.176,"",small gap,same,same
+Table A4,1990-2009 WML* Average,1.25,"",1.317,"",small gap,1.29,"",match,1.29,"",match,same,BETTER
+Table A4,1990-2009 WML* Std Dev,6.26,"",6.358,"",small gap,6.27,"",match,6.27,"",match,same,BETTER
+Table A4,1990-2009 WML* Sharpe,0.1999,"",0.207,"",small gap,0.206,"",small gap,0.206,"",small gap,same,same
+Table A4,2010-2022 WML Average,0.76,"",0.852,"",small gap,0.852,"",small gap,0.852,"",small gap,same,same
+Table A4,2010-2022 WML Std Dev,6.34,"",6.297,"",match,6.297,"",match,6.297,"",match,same,same
+Table A4,2010-2022 WML Sharpe,0.1205,"",0.135,"",small gap,0.135,"",small gap,0.135,"",small gap,same,same
+Table A4,2010-2022 WML* Average,0.53,"",0.496,"",match,0.539,"",match,0.539,"",match,same,same
+Table A4,2010-2022 WML* Std Dev,4.56,"",4.549,"",match,4.521,"",match,4.521,"",match,same,same
+Table A4,2010-2022 WML* Sharpe,0.1157,"",0.109,"",small gap,0.119,"",match,0.119,"",match,same,BETTER
+"Table A4 (V-WML, no paper row)",1930-1949 V-WML Sharpe,"","",0.103,"",not comparable,0.103,"",not comparable,0.103,"",not comparable,"",""
+"Table A4 (V-WML, no paper row)",1950-1969 V-WML Sharpe,"","",0.382,"",not comparable,0.382,"",not comparable,0.382,"",not comparable,"",""
+"Table A4 (V-WML, no paper row)",1970-1989 V-WML Sharpe,"","",0.349,"",not comparable,0.349,"",not comparable,0.349,"",not comparable,"",""
+"Table A4 (V-WML, no paper row)",1990-2009 V-WML Sharpe,"","",0.265,"",not comparable,0.265,"",not comparable,0.265,"",not comparable,"",""
+"Table A4 (V-WML, no paper row)",2010-2022 V-WML Sharpe,"","",0.195,"",not comparable,0.195,"",not comparable,0.195,"",not comparable,"",""

@@ -1,0 +1,5 @@
+variant,stocks_per_month,WML_mean,WML_sd,WML_skew,WML_sharpe,WML_min,WML_reb,WML_non,WMLs_mean,WMLs_sd,WMLs_skew,WMLs_sharpe,WMLs_reb,WMLs_non
+v4 baseline,2308,1.202,7.537,-1.99,0.159,-76.605,-4.092,2.076,1.329,5.061,0.159,0.263,1.243,1.344
+Shumway -30% also on DM/MV/DP performance delistings,2308,1.201,7.538,-1.989,0.159,-76.605,-4.094,2.076,1.329,5.062,0.16,0.263,1.243,1.344
+holding returns = raw MthRet (no DG reconstruction),2308,1.201,7.537,-1.99,0.159,-76.605,-4.094,2.076,1.333,5.065,0.163,0.263,1.243,1.347
+no $5 price filter,3028,1.437,8.789,-1.929,0.163,-78.766,-5.391,2.565,1.537,5.198,-0.197,0.296,1.27,1.581

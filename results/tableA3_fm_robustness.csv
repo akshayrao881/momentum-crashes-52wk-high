@@ -1,0 +1,19 @@
+Panel,Variant,Momentum,Mom_stars,Nearhigh,NH_stars,months,avg_N
+A. Sub-samples,Non-financial (SIC not 6000-6999),0.197,"",-1.025,**,157,1196
+A. Sub-samples,NYSE,0.157,"",-1.09,**,157,842
+A. Sub-samples,AMEX,0.341,"",-0.81,"",84,229
+A. Sub-samples,NASDAQ,0.295,*,-1.27,**,54,1307
+B. Sub-periods,1930-1949,0.08,"",-1.06,*,51,411
+B. Sub-periods,1950-1969,0.249,"",-0.386,"",30,965
+B. Sub-periods,1970-1989,0.451,"",-0.679,*,32,1800
+B. Sub-periods,1990-2009,0.15,"",-1.629,**,31,2726
+B. Sub-periods,2010-2022,0.193,"",-1.823,**,13,2297
+C. Momentum definition,"r[t-12,t-1] (no skip month)",0.283,**,-1.088,**,157,1413
+C. Momentum definition,"r[t-6,t-2] (recent 6m)",-0.102,"",-0.755,**,157,1413
+C. Momentum definition,"r[t-12,t-7] (intermediate 6m)",0.068,"",-0.889,**,157,1413
+D. Nearhigh definition,13-week (3m) high,-0.276,*,-0.654,**,157,1413
+D. Nearhigh definition,26-week (6m) high,-0.109,"",-0.797,**,157,1413
+D. Nearhigh definition,104-week (24m) high,0.037,"",-0.813,**,157,1413
+E. Rebound definition,"EW market (past 1y, EW)",0.264,*,-1.063,**,174,1613
+E. Rebound definition,past 2-year market,0.225,"",-1.251,**,103,1306
+E. Rebound definition,past 3-year market,0.264,"",-1.069,**,103,1394

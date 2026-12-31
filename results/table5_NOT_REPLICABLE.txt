@@ -1,0 +1,1 @@
+Paper Table 5 (speculative demand: small trades / order imbalance, ISSM+TAQ 1983-2001) NOT replicated: institution has no TAQ (taq_common) or ISSM subscription.

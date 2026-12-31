@@ -1,0 +1,17 @@
+Panel,Model,var,coef_pct,stars,tstat,controls,avg_N,months,adjR2_pct
+Rebound,1,mom,-0.92,**,-4.22,N,1917,157,3.15
+Rebound,1,nearhigh,,"",,N,1917,157,3.15
+Rebound,2,mom,1.086,**,8.11,N,1917,157,6.93
+Rebound,2,nearhigh,-2.772,**,-8.88,N,1917,157,6.93
+Rebound,3,mom,-0.419,**,-2.93,y,1413,157,13.53
+Rebound,3,nearhigh,,"",,y,1413,157,13.53
+Rebound,4,mom,0.211,"",1.85,y,1413,157,14.15
+Rebound,4,nearhigh,-1.029,**,-4.93,y,1413,157,14.15
+Non-rebound,5,mom,0.558,**,12.06,N,2403,950,1.89
+Non-rebound,5,nearhigh,,"",,N,2403,950,1.89
+Non-rebound,6,mom,0.425,**,8.69,N,2403,950,3.79
+Non-rebound,6,nearhigh,0.225,**,3.64,N,2403,950,3.79
+Non-rebound,7,mom,0.482,**,15.83,y,1781,950,9.52
+Non-rebound,7,nearhigh,,"",,y,1781,950,9.52
+Non-rebound,8,mom,0.324,**,10.22,y,1781,950,9.99
+Non-rebound,8,nearhigh,0.321,**,8.26,y,1781,950,9.99
